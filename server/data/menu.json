@@ -1,0 +1,74 @@
+[
+  {
+    "id": "1",
+    "name": "Crispy Samosa",
+    "description": "Golden fried pastry filled with spiced potatoes and peas, served with tamarind chutney",
+    "price": 120,
+    "image": "/placeholder.svg",
+    "category": "starters",
+    "isVeg": true
+  },
+  {
+    "id": "2",
+    "name": "Paneer Tikka",
+    "description": "Marinated cottage cheese skewers grilled with bell peppers and onions in tandoor",
+    "price": 280,
+    "image": "/placeholder.svg",
+    "category": "starters",
+    "isVeg": true
+  },
+  {
+    "id": "3",
+    "name": "Tandoori Chicken",
+    "description": "Succulent chicken pieces marinated in yogurt and spices, roasted in clay oven",
+    "price": 350,
+    "image": "/placeholder.svg",
+    "category": "starters",
+    "isVeg": false
+  },
+  {
+    "id": "4",
+    "name": "Butter Chicken",
+    "description": "Tender chicken in a rich, creamy tomato-butter sauce with aromatic spices",
+    "price": 380,
+    "image": "/placeholder.svg",
+    "category": "mains",
+    "isVeg": false
+  },
+  {
+    "id": "5",
+    "name": "Paneer Butter Masala",
+    "description": "Soft paneer cubes in velvety tomato gravy with cream and kasuri methi",
+    "price": 320,
+    "image": "/placeholder.svg",
+    "category": "mains",
+    "isVeg": true
+  },
+  {
+    "id": "6",
+    "name": "Hyderabadi Biryani",
+    "description": "Fragrant basmati rice layered with spiced meat, saffron and caramelized onions",
+    "price": 420,
+    "image": "/placeholder.svg",
+    "category": "biryani",
+    "isVeg": false
+  },
+  {
+    "id": "7",
+    "name": "Veg Dum Biryani",
+    "description": "Aromatic rice cooked with seasonal vegetables, whole spices and fresh herbs",
+    "price": 340,
+    "image": "/placeholder.svg",
+    "category": "biryani",
+    "isVeg": true
+  },
+  {
+    "id": "8",
+    "name": "Gulab Jamun",
+    "description": "Deep-fried milk dumplings soaked in rose-flavored sugar syrup",
+    "price": 150,
+    "image": "/placeholder.svg",
+    "category": "desserts",
+    "isVeg": true
+  }
+]
